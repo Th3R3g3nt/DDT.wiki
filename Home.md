@@ -11,7 +11,11 @@ This tool favors stealth over speed by design.
 * Courtesy dictionary and dictionary generator is included
 * Client can be OS built-in nslookup if PoC clients are not an option
 
+Server with example data:  
+[[https://github.com/Th3R3g3nt/DDT/blob/master/DDT-Server.png|alt=octocat]]
 
+Client with the same data:  
+[[https://github.com/Th3R3g3nt/DDT/blob/master/DDT-Client.png|alt=octocat]]
 
 ## Installation:
 * It is required to have your own domain name, where you can monitor subdomain lookup requests. Typically this can be achieved if you are the SOA for the domain and you redirect every lookup to a server where you run the DDT Server script
