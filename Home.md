@@ -58,7 +58,7 @@ Server port (default:53)
 ``--address ADDR``
 Listen address (default: All)
 
-``--verbose````
+``--verbose``
 Enable verbose output on the screen (default: False)
 
 
