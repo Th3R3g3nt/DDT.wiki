@@ -71,5 +71,5 @@ Enable verbose output on the screen (default: False)
 ### Client
 * Python 2.7
 * PowerShell <to be uploaded>
-* Any built-in OS command of nslookup equivalent can be used manually if desired
+* Any built-in OS command of nslookup equivalent can be used manually if desired (TODO is to implement a function to export a long nslookup batch file)
 
